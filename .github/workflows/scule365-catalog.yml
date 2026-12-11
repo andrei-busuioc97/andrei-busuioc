@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: |
           curl --fail --location --retry 3 'https://api.2performant.com/feed/2dba9556c.csv' -o /tmp/catalog.csv
           python - <<'PY'
@@ -32,5 +34,6 @@ jobs:
           git add magazin-scule/catalog.csv
           if ! git diff --cached --quiet; then
             git commit -m 'Actualizare catalog Scule365'
+            git pull --rebase origin main
             git push
           fi
