@@ -1,0 +1,36 @@
+name: Actualizare catalog Scule365
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 4 * * *'
+  push:
+    paths:
+      - '.github/workflows/scule365-catalog.yml'
+permissions:
+  contents: write
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --fail --location --retry 3 'https://api.2performant.com/feed/2dba9556c.csv' -o /tmp/catalog.csv
+          python - <<'PY'
+          import csv
+          with open('/tmp/catalog.csv', encoding='utf-8-sig', newline='') as f:
+              r=csv.DictReader(f)
+              assert {'title','aff_code','price','image_urls'} <= set(r.fieldnames or [])
+              rows=list(r)
+              assert rows and all('aff_code=c83f0a4fa' in x['aff_code'] for x in rows)
+          with open('magazin-scule/catalog.csv','w',encoding='utf-8',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=['title','aff_code','price','image_urls'],extrasaction='ignore')
+              w.writeheader()
+              w.writerows(rows)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add magazin-scule/catalog.csv
+          if ! git diff --cached --quiet; then
+            git commit -m 'Actualizare catalog Scule365'
+            git push
+          fi
