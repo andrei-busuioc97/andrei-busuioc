@@ -1,0 +1,28 @@
+/* Primary navigation */
+#siteHeader { position: sticky; top: 0; }
+#siteHeader .navbar { flex-direction: row; gap: 20px; }
+#siteHeader .nav-links { justify-content: flex-end; gap: 0 16px; }
+#siteHeader .nav-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+}
+#siteHeader .nav-links a::after { bottom: 4px; }
+#siteHeader .nav-links [aria-current="page"] { color: var(--green); }
+#siteHeader a:focus-visible, main a:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+@media (max-width: 860px) {
+  html { scroll-padding-top: 200px; }
+  #siteHeader .navbar { flex-direction: column; min-height: 0; gap: 2px; padding: 6px 0; }
+  #siteHeader .logo img { height: 40px; }
+  #siteHeader .nav-links { justify-content: center; gap: 0 12px; }
+  #siteHeader .nav-links a { font-size: 13px; }
+  #siteHeader .nav-links a::after { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
