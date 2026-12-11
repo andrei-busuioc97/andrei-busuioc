@@ -70,12 +70,11 @@ section{padding:100px 0}.dark-section{background:rgba(13,20,28,.72);border-block
 
 .hero .hero-content { align-self: start; }
 .hero-shop {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 16px;
+  display: grid;
+  gap: 8px;
   margin-bottom: clamp(24px, 3.4vw, 46px);
 }
+.hero-shop-row { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; }
 .hero-shop .hero-shop-button {
   gap: 16px;
   border-color: var(--green);
@@ -83,17 +82,29 @@ section{padding:100px 0}.dark-section{background:rgba(13,20,28,.72);border-block
   color: #e5fff5;
 }
 .hero-shop .hero-shop-button:hover { background: rgba(0,214,143,.24); }
-.hero-shop .hero-shop-affiliate {
-  min-height: 48px;
-  padding: 10px 15px;
-  border-color: rgba(0,214,143,.42);
-  color: #e5fff5;
+.hero-shop-row-secondary .hero-shop-button {
+  min-height: 44px;
+  padding: 8px 18px;
+  border-color: rgba(0,214,143,.36);
+  background: rgba(0,214,143,.05);
   font-size: 13px;
-  text-align: center;
 }
-.hero-shop .hero-shop-affiliate:hover { background: rgba(0,214,143,.14); color: var(--green2); }
+.hero-shop .hero-shop-affiliate {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #cbd4de;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.hero-shop .hero-shop-affiliate:hover { color: var(--green2); }
 @media (max-width: 700px) {
   .hero-shop { margin-bottom: 20px; }
+}
+@media (max-width: 360px) {
+  .hero-shop-row { gap: 0 10px; }
+  .hero-shop .hero-shop-button { gap: 8px; padding-inline: 12px; }
 }
 
 @media (min-width: 1050px) {
@@ -122,9 +133,14 @@ section{padding:100px 0}.dark-section{background:rgba(13,20,28,.72);border-block
 <main>
 <section class="hero" id="acasa"><div class="container portrait-grid"><div class="hero-content">
 <div class="hero-shop">
-  <a class="btn btn-dark hero-shop-button" href="/magazin-scule/">Magazin scule <span aria-hidden="true">→</span></a>
-  <a class="btn btn-dark hero-shop-affiliate" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8e59c17b0&amp;redirect_to=https%3A%2F%2Fwww.scule365.ro" rel="sponsored">Scule365 (link afiliat)</a>
-  <a class="btn btn-dark hero-shop-affiliate" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=b47697fd7&amp;redirect_to=https%3A%2F%2Feuroproduse.ro" rel="sponsored">Europroduse (link afiliat)</a>
+  <div class="hero-shop-row">
+    <a class="btn btn-dark hero-shop-button" href="/magazin-scule/">Magazin scule <span aria-hidden="true">→</span></a>
+    <a class="hero-shop-affiliate" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8e59c17b0&amp;redirect_to=https%3A%2F%2Fwww.scule365.ro" rel="sponsored">Scule365 (link afiliat)</a>
+  </div>
+  <div class="hero-shop-row hero-shop-row-secondary">
+    <a class="btn btn-dark hero-shop-button" href="/magazin-europroduse/">Scule și unelte <span aria-hidden="true">→</span></a>
+    <a class="hero-shop-affiliate" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=b47697fd7&amp;redirect_to=https%3A%2F%2Feuroproduse.ro" rel="sponsored">Europroduse (link afiliat)</a>
+  </div>
 </div>
 <div class="eyebrow">Făurit de Busuioc</div><h1>Din idee,<br><span>în realitate.</span></h1><p class="hero-description">Un singur loc pentru proiecte reale și digitale. Amenajări, site-uri, stickere auto, haine, printare 3D, bannere și afișe, colantări de vitrine, tapet și tablouri canvas.</p><div class="buttons"><a href="/personalizari/" class="btn btn-primary personalizari-cta">Personalizări <span aria-hidden="true">→</span></a></div><p class="delivery-note">Livrăm în țară și în afara țării</p></div><figure class="presentation-figure atelier-portrait"><img class="presentation-photo" src="assets/portrete/atelier-960.webp" srcset="assets/portrete/atelier-480.webp 480w, assets/portrete/atelier-960.webp 960w" sizes="(max-width: 950px) 90vw, 540px" width="941" height="1672" alt="Andrei Busuioc în atelier" decoding="async" fetchpriority="high"><figcaption>Imagine de prezentare</figcaption></figure></div></section>
 <div class="service-ticker" aria-label="Servicii Făurit de Busuioc"><div class="service-ticker-track"><div class="service-ticker-group"><span class="service-ticker-item">Colantări Vitrine</span><span class="service-ticker-item">Tablouri Canvas</span><span class="service-ticker-item">Tapet Personalizat</span><span class="service-ticker-item">Bannere & Afișe Personalizate</span><span class="service-ticker-item">Printare 3D</span><span class="service-ticker-item">Haine Personalizate</span><span class="service-ticker-item">Stickere Auto</span><span class="service-ticker-item">Creare Site-uri</span><span class="service-ticker-item">Amenajări Interioare</span></div><div class="service-ticker-group" aria-hidden="true"><span class="service-ticker-item">Colantări Vitrine</span><span class="service-ticker-item">Tablouri Canvas</span><span class="service-ticker-item">Tapet Personalizat</span><span class="service-ticker-item">Bannere & Afișe Personalizate</span><span class="service-ticker-item">Printare 3D</span><span class="service-ticker-item">Haine Personalizate</span><span class="service-ticker-item">Stickere Auto</span><span class="service-ticker-item">Creare Site-uri</span><span class="service-ticker-item">Amenajări Interioare</span></div></div></div>
