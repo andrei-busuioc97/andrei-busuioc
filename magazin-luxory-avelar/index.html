@@ -1,0 +1,54 @@
+<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Luxory Avelar · Catalog produse | Făurit de Busuioc</title><link rel="canonical" href="https://fauritdebusuioc.ro/magazin-luxory-avelar/"><meta name="description" content="Aparate și echipamente din oferta Luxory Avelar."><style>*{box-sizing:border-box}body{margin:0;background:#080d12;color:#fff;font:16px Arial,sans-serif;line-height:1.5}main,header{max-width:1180px;margin:auto;padding:20px}a{color:#00d68f}h1{font-size:clamp(28px,5vw,48px)}.filters{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}input,select,button{font:inherit;padding:12px;border:1px solid #35454b;border-radius:10px;background:#111b25;color:white}input{flex:1;min-width:180px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px}article{background:#111b25;border:1px solid #26363b;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}article img{width:100%;height:190px;object-fit:contain;background:white;border-radius:10px}article h2{font-size:16px;margin:0}article strong{color:#00d68f;font-size:23px}article a,.cta{display:block;background:#00d68f;color:#07130e;text-align:center;padding:12px;border-radius:10px;font-weight:bold;text-decoration:none;margin-top:auto}small,p{color:#aab5c3}button{cursor:pointer}#more{margin:24px auto;display:block}#more[hidden]{display:none}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #20352e}header a{text-decoration:none;color:#b8e9d1;font-weight:bold}main{padding-top:18px}.hero{background:linear-gradient(125deg,#153b2d,#101b19 75%);border:1px solid #315445;border-radius:22px;padding:24px;margin-bottom:18px}.hero h1{margin:8px 0;font-size:clamp(28px,5vw,48px);line-height:1.12}.hero p{margin:8px 0}.eyebrow{font-size:12px;letter-spacing:2px;color:#8ee4b6;font-weight:bold}.disclosure{font-size:12px;color:#aab5c3;margin:10px 0}.filters{margin:16px 0;gap:8px}input,select{min-width:0}article{overflow:hidden;transition:border-color .2s}article:hover{border-color:#65c99b}article a,.cta{background:#80d9aa;color:#09251a}article h2{line-height:1.35;overflow-wrap:anywhere}#status{font-size:14px}footer{margin-top:24px;border-top:1px solid #26363b;padding-top:16px}footer a{color:#8ee4b6}@media(max-width:600px){main,header{padding:14px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}article{padding:9px;gap:8px}article img{height:130px}article h2{font-size:13px}article strong{font-size:18px}article a{font-size:13px;padding:10px 4px}.filters input{flex-basis:100%}.filters select{flex:1;width:45%}.hero{padding:20px}}
+.partners { border: 1px solid #26363b; border-radius: 14px; padding: 14px 16px; background: #111b25; }
+.partners h2 { margin: 0 0 12px; font-size: 18px; }
+.partners ul { list-style: none; margin: 0; padding: 0; max-width: none; }
+.partners a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 10px 14px;
+  border: 1px solid #65c99b;
+  border-radius: 10px;
+  background: #153b2d;
+  color: #dcffec;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+.partners a:hover { background: #21543e; }
+.partners a:focus-visible { outline: 2px solid #8ee4b6; outline-offset: 3px; }
+</style></head><body><header><a href="/magazine/">← Toate magazinele</a></header><main><section class="hero"><span class="eyebrow">FĂURIT DE BUSUIOC · LUXORY AVELAR</span><h1>Luxory Avelar | Catalog produse</h1><p>Aparate și echipamente din oferta Luxory Avelar.</p><small>Catalog din 12 decembrie 2026. Verifică prețul și stocul curent pe pagina comerciantului.</small></section><p class="disclosure">Linkuri afiliate: putem primi un comision pentru cumpărăturile eligibile.</p>
+<section class="partners" aria-labelledby="partners-title">
+  <h2 id="partners-title">Magazin partener</h2>
+  <ul><li><a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=74a51c533&amp;redirect_to=https%3A%2F%2Fluxoryavelar.ro" rel="sponsored noopener" target="_blank">Mergi la Luxory Avelar →</a></li></ul>
+</section>
+<div class="filters"><input id="q" type="search" placeholder="Caută în catalog…" aria-label="Caută produse"><select id="sort" aria-label="Sortare"><option value="">Ordine catalog</option><option value="asc">Preț crescător</option><option value="desc">Preț descrescător</option></select><select id="cat" aria-label="Categorie"><option value="">Toate categoriile</option></select></div><p id="status" role="status">Se încarcă produsele…</p><div id="grid"></div><button id="more" hidden>Mai multe produse</button><footer><small>Comanda, livrarea și garanția sunt gestionate de comerciant. Prețurile și stocul se confirmă la acesta.</small></footer></main><script>
+const $=id=>document.getElementById(id), norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();let products=[],limit=24;
+function render(){if(!products.length)return;let q=norm($('q').value),cat=$('cat').value,arr=products.filter(p=>norm(p.title).includes(q)&&(!cat||p.cat===cat));if($('sort').value)arr.sort((a,b)=>$('sort').value==='asc'?a.price-b.price:b.price-a.price);$('status').textContent=arr.length+' produse găsite';$('grid').replaceChildren();for(const p of arr.slice(0,limit)){let a=document.createElement('article'),im=document.createElement('img'),h=document.createElement('h2'),pr=document.createElement('strong'),link=document.createElement('a');im.loading='lazy';im.alt=p.title;if(p.image)im.src=p.image;else im.hidden=true;im.onerror=()=>{im.hidden=true};h.textContent=p.title;pr.textContent=priceFmt.format(p.price);link.href=p.url;link.target='_self';link.rel='sponsored';link.textContent='Vezi oferta';a.append(im,h,pr,link);$('grid').append(a)}$('more').hidden=arr.length<=limit}
+const CAMPAIGN='74a51c533', AFFILIATE='c83f0a4fa';
+const priceFmt=new Intl.NumberFormat('ro-RO',{style:'currency',currency:'RON'});
+async function load(){
+  try{
+    const response=await fetch('catalog.bin');
+    if(!response.ok) throw Error('Catalog indisponibil');
+    const data=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
+    if(data.campaign!==CAMPAIGN || !Array.isArray(data.products)) throw Error('Catalog invalid');
+    products=data.products.flatMap(([title,price,image,cat,unique])=>{
+      if(typeof title!=='string'||!Number.isFinite(price)||price<0||typeof unique!=='string'||!/^[a-zA-Z0-9_-]+$/.test(unique)) return [];
+      const url=new URL('https://event.2performant.com/events/click');
+      url.search=new URLSearchParams({ad_type:'product_store',unique,aff_code:AFFILIATE,campaign_unique:CAMPAIGN});
+      let img='';try{const u=new URL(image);if(u.protocol==='https:')img=u.href;}catch{}
+      return [{title,price,image:img,cat:typeof cat==='string'?cat:'',url:url.href}];
+    });
+    if(!products.length) throw Error('Catalog fără produse');
+    for(const c of [...new Set(products.map(p=>p.cat).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ro'))){
+      const o=document.createElement('option');o.value=o.textContent=c;$('cat').append(o);
+    }
+    render();
+  }catch{
+    $('status').textContent='Momentan nu putem încărca lista de produse. Poți deschide magazinul partener din butonul de mai sus.';
+  }
+}
+for(const id of ['q','sort','cat'])$(id).addEventListener(id==='q'?'input':'change',()=>{limit=24;render()});$('more').onclick=()=>{limit+=24;render()};load();
+</script></body></html>
