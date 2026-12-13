@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510">
+ <defs>
+  <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#081313"/><stop offset="1" stop-color="#0d2421"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#9ce7c5" stop-opacity=".32"/><stop offset="1" stop-color="#9ce7c5" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bottle" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#bfead5"/><stop offset="1" stop-color="#6f9c8b"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".065"/></pattern>
+ </defs>
+ <rect width="900" height="510" fill="url(#background)"/>
+ <rect width="900" height="510" fill="url(#grid)"/>
+ <ellipse cx="693" cy="251" rx="283" ry="252" fill="url(#glow)"/>
+ <rect x="28" y="27" width="844" height="456" rx="35" fill="none" stroke="#9ce7c5" stroke-opacity=".25" stroke-width="2"/>
+ <path d="M74 139h60M74 372h391M812 372h16" stroke="#9ce7c5" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+ <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <text x="74" y="117" fill="#9ce7c5" font-weight="700" font-size="19" letter-spacing="3.1">MAGAZIN PARTENER</text>
+  <text x="72" y="218" fill="#f3faf6" font-weight="750" font-size="49" letter-spacing="-1.7">Dermatocosmetice</text>
+  <text x="72" y="285" fill="#9ce7c5" font-weight="750" font-size="50" letter-spacing="-1.8">și îngrijire</text>
+  <text x="74" y="400" fill="#cedbd6" font-weight="660" font-size="26">Spring Farma</text>
+ </g>
+ <ellipse cx="697" cy="398" rx="123" ry="16" fill="#050c0b" opacity=".5"/>
+ <g transform="translate(567 121)">
+  <rect x="35" y="18" width="74" height="35" rx="7" fill="#4a7266"/>
+  <path d="M56 19V0h67v13H77v6" fill="#a9d8c6"/>
+  <rect x="12" y="49" width="120" height="218" rx="24" fill="url(#bottle)"/>
+  <rect x="22" y="114" width="100" height="85" rx="5" fill="#edf8ee"/>
+  <path d="M72 131c-7 11-16 21-16 29a16 16 0 1 0 32 0c0-8-9-18-16-29z" fill="#328776"/>
+  <path d="M47 186h50" stroke="#6c9f8c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M158 92h97l-13 126h-71z" fill="#d1eee1"/>
+  <path d="M157 92h100v13H157z" fill="#9dc9b8"/>
+  <rect x="171" y="216" width="71" height="51" rx="6" fill="#548174"/>
+  <path d="M184 151h44m-37 14h30" fill="none" stroke="#328776" stroke-width="3" stroke-linecap="round"/>
+ </g>
+</svg>
