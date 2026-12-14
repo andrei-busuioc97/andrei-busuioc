@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510">
+ <defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#161420"/><stop offset="1" stop-color="#30202a"/></linearGradient>
+  <radialGradient id="g"><stop stop-color="#dfa86a" stop-opacity=".35"/><stop offset="1" stop-color="#dfa86a" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".065"/></pattern>
+ </defs>
+ <rect width="900" height="510" fill="url(#bg)"/><rect width="900" height="510" fill="url(#grid)"/>
+ <ellipse cx="695" cy="252" rx="275" ry="250" fill="url(#g)"/>
+ <rect x="28" y="27" width="844" height="456" rx="35" fill="none" stroke="#ffd99c" stroke-opacity=".27" stroke-width="2"/>
+ <path d="M74 139h60M74 372h391M812 372h16" stroke="#ffd99c" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+ <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <text x="74" y="117" fill="#ffd99c" font-weight="700" font-size="19" letter-spacing="3.1">MAGAZIN PARTENER</text>
+  <text x="72" y="218" fill="#fff6ec" font-weight="750" font-size="60" letter-spacing="-2">Cadouri</text>
+  <text x="72" y="285" fill="#ffd99c" font-weight="750" font-size="48" letter-spacing="-1.7">pentru cei dragi</text>
+  <text x="74" y="400" fill="#e1d0d5" font-weight="660" font-size="26">3Gifts.ro</text>
+ </g>
+ <ellipse cx="699" cy="395" rx="129" ry="16" fill="#0c0810" opacity=".5"/>
+ <rect x="587" y="234" width="220" height="145" rx="10" fill="#965868"/>
+ <rect x="573" y="206" width="248" height="46" rx="8" fill="#bd7887"/>
+ <path d="M681 206h33v173h-33z" fill="#f3c582"/>
+ <path d="M697 207c-8-29-82-23-76-58 5-33 59-15 76 58Zm0 0c8-29 82-23 76-58-5-33-59-15-76 58Z" fill="none" stroke="#f3c582" stroke-width="10" stroke-linejoin="round"/>
+ <path d="M569 142v24m-12-12h24m222-38v28m-14-14h28m11 175v24m-12-12h24" stroke="#ffd99c" stroke-width="3" stroke-linecap="round"/>
+</svg>
