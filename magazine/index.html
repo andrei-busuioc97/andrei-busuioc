@@ -11,25 +11,36 @@
 :root{--bg:#080d12;--card:#111b25;--green:#00d68f;--green2:#14eba1;--white:#fff;--muted:#aab5c3;--border:rgba(255,255,255,.08);--shadow:0 25px 70px rgba(0,0,0,.42)}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 15% 8%,rgba(0,214,143,.07),transparent 28%),var(--bg);color:var(--white);line-height:1.6;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;background:url("/favicon.png") center 55%/450px auto no-repeat;opacity:.02;pointer-events:none;z-index:0}header,main,footer{position:relative;z-index:1}a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}.container{width:min(1180px,90%);margin:auto}
 header{position:fixed;inset:0 0 auto;z-index:9999;background:rgba(8,13,18,.91);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);transition:.3s}header.scrolled{background:rgba(8,13,18,.97);box-shadow:0 10px 35px rgba(0,0,0,.28)}.navbar{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.logo img{height:56px;width:auto;max-width:245px}.nav-links{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.nav-links a{position:relative;color:#dce4ec;font-size:14px;font-weight:700;transition:.25s}.nav-links a:after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:2px;border-radius:10px;background:var(--green);transition:.25s}.nav-links a:hover,.nav-links a.active{color:var(--green)}.nav-links a:hover:after,.nav-links a.active:after{width:100%}
-main { padding-block: clamp(42px, 7vw, 88px); }
-h1 { margin-bottom: 24px; color: var(--green); font-size: clamp(38px, 6vw, 64px); line-height: 1.1; }
-.partner-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 14px; max-width: 720px; }
-.partner-links a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 56px;
-  padding: 12px 16px;
-  border: 1px solid var(--green);
-  border-radius: 12px;
-  background: #153b2d;
-  color: #e5fff5;
-  text-align: center;
-  font-weight: 700;
-}
-.partner-links a { flex-wrap: wrap; gap: 2px 6px; }
-.partner-links .partner-aff-note { color: #d7eee3; font-size: 12px; font-weight: 400; }
-.partner-links a:hover { background: #21543e; }
+main { padding-block: clamp(28px,5vw,58px) 72px; }
+.directory-head { max-width:760px; margin:0 0 26px; }
+.directory-kicker { color:var(--green); font-size:12px; font-weight:800; letter-spacing:.11em; text-transform:uppercase; }
+.directory-head h1 { margin:8px 0 8px; font-size:clamp(28px,4.6vw,48px); line-height:1.12; color:#f4faf8; letter-spacing:-.03em; }
+.directory-intro { color:#b9c6cd; font-size:15px; line-height:1.55; }
+.directory-disclaimer { display:inline-block; margin-top:12px; color:#aab5c3; font-size:12px; line-height:1.5; }
+.directory-toolbar { display:grid; gap:12px; margin:22px 0 28px; }
+.directory-search { display:flex; align-items:center; gap:10px; background:#101c23; border:1px solid #2e444a; border-radius:12px; min-height:49px; padding:0 14px; }
+.directory-search svg { flex:none; color:var(--green); }
+.directory-search input { font:inherit; font-size:15px; width:100%; min-width:0; color:white; background:transparent; border:0; outline:0; }
+.directory-search:focus-within { outline:2px solid var(--green); outline-offset:2px; }
+.directory-filters { display:flex; flex-wrap:wrap; gap:8px; }
+.directory-filters button { min-height:42px; border:1px solid #32484d; background:#101a21; color:#cbd4de; padding:8px 13px; border-radius:9px; font:inherit; font-size:13px; font-weight:700; cursor:pointer; }
+.directory-filters button[aria-pressed="true"] { border-color:var(--green); color:#e5fff5; background:#124034; }
+.directory-filters button:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+.directory-count { font-size:13px; color:#aab5c3; }
+.partner-category { margin:0 0 28px; }
+.partner-category h2 { font-size:clamp(17px,2.2vw,21px); line-height:1.3; color:#e5fff5; font-weight:800; border-bottom:1px solid #23343a; padding:0 0 10px; margin:0 0 12px; }
+.partner-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; max-width:none; }
+.partner-links a { display:flex; flex-direction:column; justify-content:space-between; align-items:flex-start; gap:6px; min-height:112px; padding:14px 15px; background:linear-gradient(145deg,#13232a,#0e181f); border:1px solid #284541; border-radius:12px; color:#f0faf6; text-decoration:none; transition:background .18s,border-color .18s; }
+.partner-links a:hover { background:#17342c; border-color:var(--green); }
+.partner-links a:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+.store-name { font-weight:800; font-size:16px; line-height:1.3; overflow-wrap:anywhere; }
+.store-desc { color:#bac8ce; font-size:13px; line-height:1.45; }
+.partner-aff-note { font-size:11px; color:#8ee9c3; line-height:1.35; }
+.partner-category[hidden],.partner-links a[hidden],#directory-empty[hidden],.directory-toolbar[hidden] { display:none!important; }
+#directory-empty { padding:18px;border:1px solid #284541;border-radius:12px;color:#cbd4de; }
+@media(max-width:850px){.partner-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){main{padding-top:26px}.directory-head{margin-bottom:18px}.directory-toolbar{margin:18px 0 23px}.directory-filters{gap:6px}.directory-filters button{font-size:12px;min-height:44px;padding:7px 10px}.partner-links{grid-template-columns:1fr;gap:8px}.partner-links a{min-height:76px;display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:4px 10px;align-items:center;padding:11px 12px}.store-name,.store-desc{grid-column:1}.partner-aff-note{grid-column:2;grid-row:1 / 3;text-align:right;font-size:11px;max-width:70px}.partner-category{margin-bottom:25px}.directory-intro{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 <link rel="stylesheet" href="/assets/site-navigation.css">
 </head>
@@ -47,31 +58,88 @@ h1 { margin-bottom: 24px; color: var(--green); font-size: clamp(38px, 6vw, 64px)
   </nav>
 </div></header>
 <main class="container">
-  <h1>Magazine</h1>
-  <div class="partner-links">
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8e59c17b0&amp;redirect_to=https%3A%2F%2Fwww.scule365.ro" rel="sponsored"><span>Scule365</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=75667dd72&amp;redirect_to=https%3A%2F%2Fmicul-meserias.ro%2F" rel="sponsored"><span>Micul Meseriaș</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=b47697fd7&amp;redirect_to=https%3A%2F%2Feuroproduse.ro" rel="sponsored"><span>Europroduse</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=74a51c533&amp;redirect_to=https%3A%2F%2Fluxoryavelar.ro" rel="sponsored"><span>Luxory Avelar</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=e661a4b76&amp;redirect_to=https%3A%2F%2Fwww.aqualine.ro%2F" rel="sponsored"><span>Aqualine</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=f919a2dce&amp;redirect_to=https%3A%2F%2Fhostico.ro%2F" rel="sponsored"><span>Hostico</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=704cb0cb9&amp;redirect_to=https%3A%2F%2Fmaprofi.ro" rel="sponsored"><span>Maprofi</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=7e537fc0d&amp;redirect_to=https%253A//www.otter.ro/" rel="sponsored"><span>Otter</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=573b44539&amp;redirect_to=https%3A%2F%2Fwww.aosom.ro" rel="sponsored"><span>Aosom</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=ace475e65&amp;redirect_to=https%3A%2F%2Fworkfit.ro" rel="sponsored"><span>Workfit</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=700969796&amp;redirect_to=https%3A%2F%2Fpromotionalprint.ro" rel="sponsored"><span>Promotional Print</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=d9672e7c9&amp;redirect_to=https%3A%2F%2Fmobilstore.ro" rel="sponsored"><span>Mobilstore</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=617ba0af0&amp;redirect_to=https%3A%2F%2Fnuviabeauty.ro" rel="sponsored"><span>Nuvia Beauty</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=3ff2340bd&amp;redirect_to=https%3A%2F%2Ffrapperie.ro" rel="sponsored"><span>Frapperie</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=95ff9b01a&amp;redirect_to=https%3A%2F%2Fwww.scentoparfum.ro" rel="sponsored"><span>Scento Parfum</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=1ec3596e6&amp;redirect_to=https%3A%2F%2Fwww.springfarma.com" rel="sponsored"><span>Spring Farma</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=d7287555a&amp;redirect_to=https%3A%2F%2Fwww.3gifts.ro%2F" rel="sponsored"><span>3Gifts.ro</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8727b63f4&amp;redirect_to=https%253A//www.brico.ro/" rel="sponsored"><span>Brico.ro</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=82ec146ca&amp;redirect_to=https%253A//store.irinareisler.ro/" rel="sponsored"><span>By Irina Reisler</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=522f2a38e&amp;redirect_to=https%253A//underarmour.ro/" rel="sponsored"><span>Under Armour</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
-    <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=54d396a54&amp;redirect_to=https%253A//edituracasa.ro/" rel="sponsored"><span>Editura Casa</span> <small class="partner-aff-note">(link afiliat)</small> <span aria-hidden="true">→</span></a>
+  <div class="directory-head">
+    <p class="directory-kicker">Făurit de Busuioc</p>
+    <h1>Magazine partenere</h1>
+    <p class="directory-intro">Descoperă magazinele noastre partenere și găsește rapid ceea ce cauți.</p>
+    <p class="directory-disclaimer">Publicitate · Linkuri afiliate. Cumpărăturile se fac pe site-ul fiecărui magazin. Putem primi un comision pentru comenzile eligibile.</p>
   </div>
+  <div class="directory-toolbar" hidden>
+    <label class="directory-search" for="store-search"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="store-search" type="search" placeholder="Caută magazin sau categorie…" aria-label="Caută un magazin sau categorie"></label>
+    <div class="directory-filters" role="group" aria-label="Filtrează magazinele">
+     <button type="button" data-category="all" aria-pressed="true">Toate</button>
+     <button type="button" data-category="group-0" aria-pressed="false">Scule, casă și grădină</button>
+     <button type="button" data-category="group-1" aria-pressed="false">Modă și echipamente</button>
+     <button type="button" data-category="group-2" aria-pressed="false">Frumusețe și îngrijire</button>
+     <button type="button" data-category="group-3" aria-pressed="false">Tehnologie și servicii digitale</button>
+     <button type="button" data-category="group-4" aria-pressed="false">Cadouri, print și lectură</button>
+     <button type="button" data-category="group-5" aria-pressed="false">Alimentație și băuturi</button>
+    </div>
+    <p class="directory-count" id="directory-count" aria-live="polite">26 magazine</p>
+  </div>
+  <div id="partner-directory">
+    <section class="partner-category" data-category="group-0" aria-labelledby="group-title-0">
+      <h2 id="group-title-0">Scule, casă și grădină</h2>
+      <div class="partner-links">
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8e59c17b0&amp;redirect_to=https%3A%2F%2Fwww.scule365.ro" rel="sponsored"><span class="store-name">Scule365</span><span class="store-desc">Scule electrice și accesorii</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=75667dd72&amp;redirect_to=https%3A%2F%2Fmicul-meserias.ro%2F" rel="sponsored"><span class="store-name">Micul Meseriaș</span><span class="store-desc">Scule pentru casă și grădină</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=b47697fd7&amp;redirect_to=https%3A%2F%2Feuroproduse.ro" rel="sponsored"><span class="store-name">Europroduse</span><span class="store-desc">Unelte pentru atelier și șantier</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8727b63f4&amp;redirect_to=https%253A//www.brico.ro/" rel="sponsored"><span class="store-name">Brico.ro</span><span class="store-desc">Baie, instalații și amenajări</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=e661a4b76&amp;redirect_to=https%3A%2F%2Fwww.aqualine.ro%2F" rel="sponsored"><span class="store-name">Aqualine</span><span class="store-desc">Filtre și sisteme pentru apă</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=704cb0cb9&amp;redirect_to=https%3A%2F%2Fmaprofi.ro" rel="sponsored"><span class="store-name">Maprofi</span><span class="store-desc">Copertine și mobilier de terasă</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=573b44539&amp;redirect_to=https%3A%2F%2Fwww.aosom.ro" rel="sponsored"><span class="store-name">Aosom</span><span class="store-desc">Mobilier pentru casă și grădină</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=74a51c533&amp;redirect_to=https%3A%2F%2Fluxoryavelar.ro" rel="sponsored"><span class="store-name">Luxory Avelar</span><span class="store-desc">Electrocasnice și articole pentru casă</span><small class="partner-aff-note">Link afiliat</small></a>
+      </div>
+    </section>
+    <section class="partner-category" data-category="group-1" aria-labelledby="group-title-1">
+      <h2 id="group-title-1">Modă și echipamente</h2>
+      <div class="partner-links">
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=ace475e65&amp;redirect_to=https%3A%2F%2Fworkfit.ro" rel="sponsored"><span class="store-name">Workfit</span><span class="store-desc">Îmbrăcăminte și încălțăminte de lucru</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=7e537fc0d&amp;redirect_to=https%253A//www.otter.ro/" rel="sponsored"><span class="store-name">Otter</span><span class="store-desc">Încălțăminte, genți și accesorii</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=522f2a38e&amp;redirect_to=https%253A//underarmour.ro/" rel="sponsored"><span class="store-name">Under Armour</span><span class="store-desc">Încălțăminte și haine sport</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=a5e9e1225&amp;redirect_to=https%253A//answear.ro" rel="sponsored"><span class="store-name">Answear</span><span class="store-desc">Modă, încălțăminte și accesorii</span><small class="partner-aff-note">Link afiliat</small></a>
+      </div>
+    </section>
+    <section class="partner-category" data-category="group-2" aria-labelledby="group-title-2">
+      <h2 id="group-title-2">Frumusețe și îngrijire</h2>
+      <div class="partner-links">
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=617ba0af0&amp;redirect_to=https%3A%2F%2Fnuviabeauty.ro" rel="sponsored"><span class="store-name">Nuvia Beauty</span><span class="store-desc">Produse profesionale de frumusețe</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=95ff9b01a&amp;redirect_to=https%3A%2F%2Fwww.scentoparfum.ro" rel="sponsored"><span class="store-name">Scento Parfum</span><span class="store-desc">Parfumuri și arome</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=82ec146ca&amp;redirect_to=https%253A//store.irinareisler.ro/" rel="sponsored"><span class="store-name">By Irina Reisler</span><span class="store-desc">Cosmetice și îngrijire</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=1ec3596e6&amp;redirect_to=https%3A%2F%2Fwww.springfarma.com" rel="sponsored"><span class="store-name">Spring Farma</span><span class="store-desc">Dermatocosmetice și îngrijire</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=64cd258ce&amp;redirect_to=https%253A//Longlash.ro" rel="sponsored"><span class="store-name">Longlash</span><span class="store-desc">Îngrijire și produse de frumusețe</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8ded2f65b&amp;redirect_to=https%253A//www.pfarma.ro" rel="sponsored"><span class="store-name">Pfarma</span><span class="store-desc">Farmacie și îngrijire</span><small class="partner-aff-note">Link afiliat</small></a>
+      </div>
+    </section>
+    <section class="partner-category" data-category="group-3" aria-labelledby="group-title-3">
+      <h2 id="group-title-3">Tehnologie și servicii digitale</h2>
+      <div class="partner-links">
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=d9672e7c9&amp;redirect_to=https%3A%2F%2Fmobilstore.ro" rel="sponsored"><span class="store-name">Mobilstore</span><span class="store-desc">Accesorii pentru telefoane</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=f919a2dce&amp;redirect_to=https%3A%2F%2Fhostico.ro%2F" rel="sponsored"><span class="store-name">Hostico</span><span class="store-desc">Găzduire web și domenii</span><small class="partner-aff-note">Link afiliat</small></a>
+      </div>
+    </section>
+    <section class="partner-category" data-category="group-4" aria-labelledby="group-title-4">
+      <h2 id="group-title-4">Cadouri, print și lectură</h2>
+      <div class="partner-links">
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=d7287555a&amp;redirect_to=https%3A%2F%2Fwww.3gifts.ro%2F" rel="sponsored"><span class="store-name">3Gifts.ro</span><span class="store-desc">Cadouri și idei de sezon</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=700969796&amp;redirect_to=https%3A%2F%2Fpromotionalprint.ro" rel="sponsored"><span class="store-name">Promotional Print</span><span class="store-desc">Produse și materiale promoționale</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=54d396a54&amp;redirect_to=https%253A//edituracasa.ro/" rel="sponsored"><span class="store-name">Editura Casa</span><span class="store-desc">Cărți pentru copii și hobby</span><small class="partner-aff-note">Link afiliat</small></a>
+      </div>
+    </section>
+    <section class="partner-category" data-category="group-5" aria-labelledby="group-title-5">
+      <h2 id="group-title-5">Alimentație și băuturi</h2>
+      <div class="partner-links">
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=3ff2340bd&amp;redirect_to=https%3A%2F%2Ffrapperie.ro" rel="sponsored"><span class="store-name">Frapperie</span><span class="store-desc">Cafea și băuturi</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=9abbbd0e9&amp;redirect_to=https%253A//aronia-charlottenburg.ro/" rel="sponsored"><span class="store-name">Aronia Charlottenburg</span><span class="store-desc">Produse alimentare naturale</span><small class="partner-aff-note">Link afiliat</small></a>
+        <a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=e62532c33&amp;redirect_to=https%253A//www.lifebox.ro/" rel="sponsored"><span class="store-name">LifeBox</span><span class="store-desc">Meniuri și mâncare pregătită</span><small class="partner-aff-note">Link afiliat</small></a>
+      </div>
+    </section>
+  </div>
+  <p id="directory-empty" hidden>Nu am găsit niciun magazin. Încearcă alt cuvânt sau apasă «Toate».</p>
 </main>
+<script>
+(()=>{const toolbar=document.querySelector('.directory-toolbar');const input=document.querySelector('#store-search');const groups=[...document.querySelectorAll('.partner-category')];const buttons=[...document.querySelectorAll('.directory-filters button')];let category='all';const normalize=s=>s.toLocaleLowerCase('ro').normalize('NFD').replace(/[\u0300-\u036f]/g,'');const render=()=>{const q=normalize(input.value.trim());let count=0;groups.forEach(group=>{let visible=0;[...group.querySelectorAll('.partner-links a')].forEach(card=>{const match=(category==='all'||category===group.dataset.category)&&(!q||normalize(card.textContent+' '+group.querySelector('h2').textContent).includes(q));card.hidden=!match;if(match)visible++;});group.hidden=visible===0;count+=visible;});document.querySelector('#directory-count').textContent=count===1?'1 magazin':count+' magazine';document.querySelector('#directory-empty').hidden=count!==0;};buttons.forEach(button=>button.addEventListener('click',()=>{category=button.dataset.category;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));render();}));input.addEventListener('input',render);toolbar.hidden=false;render();})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a38eb7d923147908e04336adc6a6f94"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
