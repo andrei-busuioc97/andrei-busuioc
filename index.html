@@ -72,38 +72,15 @@ section{padding:100px 0}.dark-section{background:rgba(13,20,28,.72);border-block
 }
 
 .hero .hero-content { align-self: start; }
-.hero-shop {
-  display: grid;
-  gap: 8px;
-  margin-bottom: clamp(24px, 3.4vw, 46px);
-}
-.hero-shop .hero-shop-title { margin: 0 0 3px; color: var(--green); font-size: clamp(13px, 1.8vw, 15px); line-height: 1.35; font-weight: 700; letter-spacing: .04em; }
-.hero-shop-row { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; }
-.hero-shop .hero-shop-button {
-  flex: 0 0 min(188px, 100%);
-  min-height: 48px;
-  padding: 6px 10px;
-  gap: 2px 6px;
-  flex-wrap: wrap;
-  text-align: center;
-  font-size: 13px;
-  line-height: 1.25;
-  border-color: rgba(0,214,143,.42);
-  background: rgba(0,214,143,.10);
-  color: #e5fff5;
-}
-.hero-shop .hero-shop-button:hover { background: rgba(0,214,143,.24); }
-.hero-shop .partner-aff-note { color: #cbd4de; font-size: 11px; font-weight: 400; }
-.hero-shop .partner-description { flex: 1 1 108px; min-width: 0; color: #cbd4de; font-size: 13px; line-height: 1.35; }
-@media (max-width: 350px) {
-  .hero-shop .partner-description { flex-basis: 100%; padding: 3px 0 2px 3px; }
-}
-@media (max-width: 700px) {
-  .hero-shop { margin-bottom: 20px; }
-}
-@media (max-width: 360px) {
-  .hero-shop-row { gap: 0 10px; }
-}
+.hero-shop { margin-bottom: clamp(24px, 3.4vw, 46px); }
+.all-partners-button { display: grid; grid-template-columns: 44px minmax(0,1fr); gap: 14px; align-items:center; width: min(100%, 510px); min-height: 82px; padding: 14px 18px; border: 1px solid rgba(0,214,143,.55); border-radius: 17px; color: #e5fff5; background: linear-gradient(110deg,rgba(0,214,143,.18),rgba(0,214,143,.045)); box-shadow: 0 8px 26px rgba(0,0,0,.22); text-decoration:none; transition: background .2s,border-color .2s; }
+.all-partners-button:hover { background: rgba(0,214,143,.22); border-color: var(--green); }
+.all-partners-button:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+.partners-icon { display: grid; place-items:center; width:44px; height:44px; color:var(--green); background: rgba(0,214,143,.10); border:1px solid rgba(0,214,143,.24); border-radius:12px; }
+.partners-content { min-width:0; display:grid; gap:3px; }
+.partners-content strong { font-size:clamp(16px,2.1vw,21px); line-height:1.28; font-weight:800; }
+.partners-content small { font-size:12px; color:#cbd4de; line-height:1.4; }
+@media(max-width:700px){.hero-shop{margin-bottom:20px}.all-partners-button{min-height:76px;padding:12px;gap:12px}.partners-content small{font-size:12px}}
 
 @media (min-width: 1050px) {
   #proiecte .hub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -140,288 +117,23 @@ section{padding:100px 0}.dark-section{background:rgba(13,20,28,.72);border-block
 </div></header>
 <main>
 <section class="hero" id="acasa"><div class="container portrait-grid"><div class="hero-content">
-<div class="hero-shop" role="group" aria-labelledby="hero-shop-title">
-  <h2 id="hero-shop-title" class="hero-shop-title">Magazine partenere</h2>
-  <div class="hero-shop-row">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8e59c17b0&amp;redirect_to=https%3A%2F%2Fwww.scule365.ro" rel="sponsored"><span>Scule365</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Scule electrice și accesorii</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=75667dd72&amp;redirect_to=https%3A%2F%2Fmicul-meserias.ro%2F" rel="sponsored"><span>Micul Meseriaș</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Scule pentru casă și grădină</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=b47697fd7&amp;redirect_to=https%3A%2F%2Feuroproduse.ro" rel="sponsored"><span>Europroduse</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Unelte pentru atelier și șantier</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=74a51c533&amp;redirect_to=https%3A%2F%2Fluxoryavelar.ro" rel="sponsored"><span>Luxory Avelar</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Electrocasnice și articole pentru casă</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=e661a4b76&amp;redirect_to=https%3A%2F%2Fwww.aqualine.ro%2F" rel="sponsored"><span>Aqualine</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Filtre și sisteme pentru apă</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=f919a2dce&amp;redirect_to=https%3A%2F%2Fhostico.ro%2F" rel="sponsored"><span>Hostico</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Găzduire web și domenii</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=704cb0cb9&amp;redirect_to=https%3A%2F%2Fmaprofi.ro" rel="sponsored"><span>Maprofi</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Copertine și mobilier de terasă</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=7e537fc0d&amp;redirect_to=https%253A//www.otter.ro/" rel="sponsored"><span>Otter</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Încălțăminte, genți și accesorii</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=573b44539&amp;redirect_to=https%3A%2F%2Fwww.aosom.ro" rel="sponsored"><span>Aosom</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Mobilier pentru casă și grădină</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=ace475e65&amp;redirect_to=https%3A%2F%2Fworkfit.ro" rel="sponsored"><span>Workfit</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Îmbrăcăminte și încălțăminte de lucru</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=700969796&amp;redirect_to=https%3A%2F%2Fpromotionalprint.ro" rel="sponsored"><span>Promotional Print</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Produse și materiale promoționale</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=d9672e7c9&amp;redirect_to=https%3A%2F%2Fmobilstore.ro" rel="sponsored"><span>Mobilstore</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Accesorii pentru telefoane</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=617ba0af0&amp;redirect_to=https%3A%2F%2Fnuviabeauty.ro" rel="sponsored"><span>Nuvia Beauty</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Produse profesionale de frumusețe</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=3ff2340bd&amp;redirect_to=https%3A%2F%2Ffrapperie.ro" rel="sponsored"><span>Frapperie</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Cafea și băuturi</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=95ff9b01a&amp;redirect_to=https%3A%2F%2Fwww.scentoparfum.ro" rel="sponsored"><span>Scento Parfum</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Parfumuri și arome</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=1ec3596e6&amp;redirect_to=https%3A%2F%2Fwww.springfarma.com" rel="sponsored"><span>Spring Farma</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Dermatocosmetice și îngrijire</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=d7287555a&amp;redirect_to=https%3A%2F%2Fwww.3gifts.ro%2F" rel="sponsored"><span>3Gifts.ro</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Cadouri și idei de sezon</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8727b63f4&amp;redirect_to=https%253A//www.brico.ro/" rel="sponsored"><span>Brico.ro</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Baie, instalații și amenajări</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=82ec146ca&amp;redirect_to=https%253A//store.irinareisler.ro/" rel="sponsored"><span>By Irina Reisler</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Cosmetice și îngrijire</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=522f2a38e&amp;redirect_to=https%253A//underarmour.ro/" rel="sponsored"><span>Under Armour</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Încălțăminte și haine sport</span>
-  </div>
-  <div class="hero-shop-row hero-shop-row-secondary">
-    <a class="btn btn-dark hero-shop-button" href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=54d396a54&amp;redirect_to=https%253A//edituracasa.ro/" rel="sponsored"><span>Editura Casa</span> <small class="partner-aff-note">(link afiliat)</small></a>
-    <span class="partner-description">Cărți pentru copii și hobby</span>
-  </div>
+<div class="hero-shop" role="group" aria-label="Magazine partenere">
+  <a class="all-partners-button" href="/magazine/" aria-label="Vezi toate magazinele partenere">
+    <span class="partners-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l1.5 13h-17L5 8Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></span>
+    <span class="partners-content"><strong>Toate magazinele partenere</strong><small>Explorează scule, casă, modă și multe altele.</small></span>
+  </a>
 </div>
 <div class="eyebrow">Făurit de Busuioc</div><h1>Din idee,<br><span>în realitate.</span></h1><p class="hero-description">Un singur loc pentru proiecte reale și digitale. Amenajări, site-uri, stickere auto, haine, printare 3D, bannere și afișe, colantări de vitrine, tapet și tablouri canvas.</p><div class="buttons"><a href="/personalizari/" class="btn btn-primary personalizari-cta">Personalizări <span aria-hidden="true">→</span></a></div><p class="delivery-note">Livrăm în țară și în afara țării</p></div><figure class="presentation-figure atelier-portrait"><img class="presentation-photo" src="assets/portrete/atelier-960.webp" srcset="assets/portrete/atelier-480.webp 480w, assets/portrete/atelier-960.webp 960w" sizes="(max-width: 950px) 90vw, 540px" width="941" height="1672" alt="Andrei Busuioc în atelier" decoding="async" fetchpriority="high"><figcaption>Imagine de prezentare</figcaption></figure></div></section>
 <div class="service-ticker" aria-label="Servicii Făurit de Busuioc"><div class="service-ticker-track"><div class="service-ticker-group"><span class="service-ticker-item">Colantări Vitrine</span><span class="service-ticker-item">Tablouri Canvas</span><span class="service-ticker-item">Tapet Personalizat</span><span class="service-ticker-item">Bannere & Afișe Personalizate</span><span class="service-ticker-item">Printare 3D</span><span class="service-ticker-item">Haine Personalizate</span><span class="service-ticker-item">Stickere Auto</span><span class="service-ticker-item">Creare Site-uri</span><span class="service-ticker-item">Amenajări Interioare</span></div><div class="service-ticker-group" aria-hidden="true"><span class="service-ticker-item">Colantări Vitrine</span><span class="service-ticker-item">Tablouri Canvas</span><span class="service-ticker-item">Tapet Personalizat</span><span class="service-ticker-item">Bannere & Afișe Personalizate</span><span class="service-ticker-item">Printare 3D</span><span class="service-ticker-item">Haine Personalizate</span><span class="service-ticker-item">Stickere Auto</span><span class="service-ticker-item">Creare Site-uri</span><span class="service-ticker-item">Amenajări Interioare</span></div></div></div>
-<section id="proiecte"><div class="container"><div class="heading reveal"><h2>Servicii și magazine</h2></div><div class="hub-grid">
+<section id="proiecte"><div class="container"><div class="heading reveal"><h2>Servicii</h2></div><div class="hub-grid">
 <a href="creare-site-uri/" class="hub-card reveal"><div class="hub-image"><img src="creare-site-uri/site-uri-web.webp" alt="Creare site-uri web Făurit de Busuioc" loading="lazy" decoding="async"></div><div class="hub-content"><span class="hub-number">01 • DIGITAL</span><h3>Creare Site-uri</h3><p>Site-uri de prezentare și portofolii moderne, responsive și pregătite pentru promovare online.</p><div class="hub-link">Vezi pagina <span>→</span></div></div></a>
 <a href="lucrari/" class="hub-card reveal delay-1"><div class="hub-image"><img src="lucrari/1.jpeg" alt="Lucrări amenajări Făurit de Busuioc" loading="lazy" decoding="async"></div><div class="hub-content"><span class="hub-number">02 • LUCRĂRI</span><h3>Lucrări & Amenajări</h3><p>Amenajări, băi, gresie, faianță, parchet, electrică și lucrări tehnice.</p><div class="hub-link">Vezi lucrările <span>→</span></div></div></a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8e59c17b0&amp;redirect_to=https%3A%2F%2Fwww.scule365.ro" class="hub-card reveal delay-2" rel="sponsored">
-  <div class="hub-image"><img src="/assets/scule-atelier-renovari.webp" alt="" width="900" height="600" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">SCULE ȘI UNELTE</span>
-    <h3>Scule365</h3>
-    <p>Descoperă scule și unelte pentru atelier, șantier și gospodărie.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=b47697fd7&amp;redirect_to=https%3A%2F%2Feuroproduse.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-product"><img src="https://europroduse.ro/image/774532900/p/raw/6/masina-de-slefuit-excentrica-procraft-ex950e-240w-12-000-rpm-125mm-104065956.webp" alt="Șlefuitor excentric din catalogul Europroduse" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <h3>Europroduse</h3>
-    <p>Scule electrice, accesorii de montaj și echipamente pentru grădină.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
 <a href="/personalizari/" class="hub-card reveal">
   <div class="hub-image hub-image-personalizari"><img src="/assets/personalizari-toate-serviciile.webp" alt="Stickere auto, bannere și afișe, haine personalizate, printare 3D, tablouri canvas, tapet personalizat, colantări vitrine și cărți de vizită" width="960" height="640" loading="lazy" decoding="async"></div>
   <div class="hub-content">
     <h3>Personalizări</h3>
     <p>Explorează cele opt servicii, de la stickere auto și haine personalizate la printare 3D și colantări.</p>
     <div class="hub-link">Vezi personalizările <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=e661a4b76&amp;redirect_to=https%3A%2F%2Fwww.aqualine.ro%2F" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/aqualine.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <h3>Aqualine</h3>
-    <p>Filtre și sisteme de tratare a apei pentru locuință și birou.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=f919a2dce&amp;redirect_to=https%3A%2F%2Fhostico.ro%2F" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-hostico"><img src="https://hostico.ro/images/web-hosting-menu.300.webp" alt="Ilustrație pentru găzduirea web Hostico" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <h3>Hostico</h3>
-    <p>Găzduire web și domenii pentru proiecte online.</p>
-    <div class="hub-link">Vezi serviciile (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=74a51c533&amp;redirect_to=https%3A%2F%2Fluxoryavelar.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image"><img src="https://gomagcdn.ro/domains3/luxoryavelar.ro/files/banner/81962.jpeg" alt="Aparate din oferta Luxory Avelar" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <h3>Luxory Avelar</h3>
-    <p>Electrocasnice, gadgeturi și articole pentru casă.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=704cb0cb9&amp;redirect_to=https%3A%2F%2Fmaprofi.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image"><img src="https://maprofi.ro/cdn/shop/files/COPERTINA_MAPROFI_BANNER.jpg?v=1795174957&amp;width=900" alt="Copertine din oferta Maprofi" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <h3>Maprofi</h3>
-    <p>Copertine, mobilier de terasă și măști pentru calorifere.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=75667dd72&amp;redirect_to=https%3A%2F%2Fmicul-meserias.ro%2F" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/micul-meserias.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">CASĂ ȘI GRĂDINĂ</span>
-    <h3>Micul Meseriaș</h3>
-    <p>Motocoase, pompe, scule electrice și unelte pentru lucrări în jurul casei.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=7e537fc0d&amp;redirect_to=https%253A//www.otter.ro/" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/otter.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">MODĂ ȘI ACCESORII</span>
-    <h3>Otter</h3>
-    <p>Încălțăminte, genți și accesorii pentru ținute de zi cu zi.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=573b44539&amp;redirect_to=https%3A%2F%2Fwww.aosom.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/aosom.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">CASĂ ȘI AMENAJARE</span>
-    <h3>Aosom</h3>
-    <p>Mobilier de interior și exterior, articole pentru terasă și grădină.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=ace475e65&amp;redirect_to=https%3A%2F%2Fworkfit.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/workfit.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">ECHIPAMENT DE LUCRU</span>
-    <h3>Workfit</h3>
-    <p>Îmbrăcăminte de lucru, uniforme și încălțăminte de protecție.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=700969796&amp;redirect_to=https%3A%2F%2Fpromotionalprint.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/promotional-print.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">BRANDING ȘI CADOURI</span>
-    <h3>Promotional Print</h3>
-    <p>Articole personalizabile și cadouri promoționale pentru firme, echipe sau evenimente.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=d9672e7c9&amp;redirect_to=https%3A%2F%2Fmobilstore.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/mobilstore.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">TELEFOANE ȘI ACCESORII</span>
-    <h3>Mobilstore</h3>
-    <p>Huse, folii de protecție, încărcătoare și cabluri pentru telefoane.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=617ba0af0&amp;redirect_to=https%3A%2F%2Fnuviabeauty.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/nuvia-beauty.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">ÎNGRIJIRE PERSONALĂ</span>
-    <h3>Nuvia Beauty</h3>
-    <p>Produse profesionale pentru îngrijirea părului, tenului și corpului.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=3ff2340bd&amp;redirect_to=https%3A%2F%2Ffrapperie.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/frapperie.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">CAFEA ȘI BĂUTURI</span>
-    <h3>Frapperie</h3>
-    <p>Cafea, siropuri și ingrediente pentru frappé, latte și alte băuturi.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=95ff9b01a&amp;redirect_to=https%3A%2F%2Fwww.scentoparfum.ro" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/scento-parfum.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">PARFUMURI</span>
-    <h3>Scento Parfum</h3>
-    <p>Parfumuri și produse parfumate, de la note proaspete la arome intense.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=1ec3596e6&amp;redirect_to=https%3A%2F%2Fwww.springfarma.com" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/spring-farma.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">ÎNGRIJIRE PERSONALĂ</span>
-    <h3>Spring Farma</h3>
-    <p>Dermatocosmetice și produse de îngrijire pentru piele și păr.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=d7287555a&amp;redirect_to=https%3A%2F%2Fwww.3gifts.ro%2F" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/3gifts.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">CADOURI</span>
-    <h3>3Gifts.ro</h3>
-    <p>Cadouri pentru cei dragi, idei pentru casă și surprize pentru ocazii speciale.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=8727b63f4&amp;redirect_to=https%253A//www.brico.ro/" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/brico.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">BAIE ȘI AMENAJĂRI</span>
-    <h3>Brico.ro</h3>
-    <p>Coloane de duș, baterii, obiecte sanitare și accesorii pentru baie și casă.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=82ec146ca&amp;redirect_to=https%253A//store.irinareisler.ro/" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/byirina.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">ÎNGRIJIRE PERSONALĂ</span>
-    <h3>By Irina Reisler</h3>
-    <p>Cosmetice pentru ten și corp, uleiuri și produse pentru masaj.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=522f2a38e&amp;redirect_to=https%253A//underarmour.ro/" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/under-armour.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">SPORT ȘI ANTRENAMENT</span>
-    <h3>Under Armour</h3>
-    <p>Încălțăminte și haine sport pentru alergare, sală și antrenamente.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
-  </div>
-</a>
-<a href="https://event.2performant.com/events/click?ad_type=quicklink&amp;aff_code=c83f0a4fa&amp;unique=54d396a54&amp;redirect_to=https%253A//edituracasa.ro/" class="hub-card reveal" rel="sponsored">
-  <div class="hub-image hub-image-partner"><img src="/assets/parteneri/editura-casa.svg" alt="" width="900" height="510" loading="lazy" decoding="async"></div>
-  <div class="hub-content">
-    <span class="hub-number">CĂRȚI ȘI HOBBY</span>
-    <h3>Editura Casa</h3>
-    <p>Cărți pentru copii și ghiduri practice de hobby, grădinărit și proiecte pentru casă.</p>
-    <div class="hub-link">Vezi magazinul (link afiliat) <span aria-hidden="true">→</span></div>
   </div>
 </a>
 </div></div></section>
